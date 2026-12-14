@@ -12,13 +12,13 @@ open it. You never have to download it again, and the links below never change.
 
 | App · অ্যাপ | Website | Download |
 |---|---|---|
-| Maitpanel ERP | https://erp.maitpanel.com | [maitpanel-erp.apk](https://github.com/maitpanel/maitpanel-apps/releases/latest/download/maitpanel-erp.apk) |
-| My Outlay | https://app.maitpanel.com | [maitpanel-outlay.apk](https://github.com/maitpanel/maitpanel-apps/releases/latest/download/maitpanel-outlay.apk) |
-| Maitpanel Shop | https://shop.maitpanel.com | [maitpanel-shop.apk](https://github.com/maitpanel/maitpanel-apps/releases/latest/download/maitpanel-shop.apk) |
-| Maitpanel Clips | https://clips.maitpanel.com | [maitpanel-clips.apk](https://github.com/maitpanel/maitpanel-apps/releases/latest/download/maitpanel-clips.apk) |
-| Sheba IT Solution | https://shebaitsolution.com | [sheba-it-solution.apk](https://github.com/maitpanel/maitpanel-apps/releases/latest/download/sheba-it-solution.apk) |
-| Maitpanel Travels | https://travel.maitpanel.com | [maitpanel-travel.apk](https://github.com/maitpanel/maitpanel-apps/releases/latest/download/maitpanel-travel.apk) |
-| Maitpanel | https://maitpanel.com | [maitpanel-site.apk](https://github.com/maitpanel/maitpanel-apps/releases/latest/download/maitpanel-site.apk) |
+| Maitpanel ERP | https://erp.maitpanel.com | [maitpanel-erp.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/maitpanel-erp.apk) |
+| My Outlay | https://app.maitpanel.com | [maitpanel-outlay.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/maitpanel-outlay.apk) |
+| Maitpanel Shop | https://shop.maitpanel.com | [maitpanel-shop.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/maitpanel-shop.apk) |
+| Maitpanel Clips | https://clips.maitpanel.com | [maitpanel-clips.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/maitpanel-clips.apk) |
+| Sheba IT Solution | https://shebaitsolution.com | [sheba-it-solution.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/sheba-it-solution.apk) |
+| Maitpanel Travels | https://travel.maitpanel.com | [maitpanel-travel.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/maitpanel-travel.apk) |
+| Maitpanel | https://maitpanel.com | [maitpanel-site.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/maitpanel-site.apk) |
 
 **Install · ইনস্টল**
 1. Tap the download link on the phone. · ফোনে ডাউনলোড লিংকে চাপ দিন।
