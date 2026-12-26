@@ -2,20 +2,23 @@
 
 Android and iPhone apps for every Maitpanel website. Each app opens the live website full screen, like a normal app,
 so **every update reaches you by itself**: when we update the website, the app shows the new version the next time you
-open it. You never have to download it again, and the links below never change.
+open it. When the app itself gets a new version, it tells you and asks before it updates. The links below never change.
 
 মেইটপ্যানেলের প্রতিটি ওয়েবসাইটের Android ও iPhone অ্যাপ। অ্যাপ খুললে লাইভ সাইটটা পুরো স্ক্রিনে অ্যাপের মতো চলে, তাই
-**আপডেট নিজে থেকেই আসে**: আমরা সাইট আপডেট করলে পরের বার অ্যাপ খুললেই নতুনটা দেখবেন। আবার ডাউনলোড করতে হবে না,
-নিচের লিংকও কখনো বদলাবে না।
+**আপডেট নিজে থেকেই আসে**: আমরা সাইট আপডেট করলে পরের বার অ্যাপ খুললেই নতুনটা দেখবেন। অ্যাপের নিজের নতুন সংস্করণ এলে
+অ্যাপই জানাবে আর আপডেটের আগে জিজ্ঞেস করবে। নিচের লিংক কখনো বদলাবে না।
 
 ## Android (download / ডাউনলোড)
 
 | App · অ্যাপ | Website | Download |
 |---|---|---|
 | Maitpanel ERP | https://erp.maitpanel.com | [maitpanel-erp.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/maitpanel-erp.apk) |
+| Maitpanel One | https://one.maitpanel.com | [maitpanel-one.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/maitpanel-one.apk) |
+| Maitpanel POS | https://pos.maitpanel.com | [maitpanel-pos.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/maitpanel-pos.apk) |
 | My Outlay | https://app.maitpanel.com | [maitpanel-outlay.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/maitpanel-outlay.apk) |
 | Maitpanel Shop | https://shop.maitpanel.com | [maitpanel-shop.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/maitpanel-shop.apk) |
 | Maitpanel Clips | https://clips.maitpanel.com | [maitpanel-clips.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/maitpanel-clips.apk) |
+| Maitpanel Sheba | https://sheba.maitpanel.com | [maitpanel-sheba.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/maitpanel-sheba.apk) |
 | Sheba IT Solution | https://shebaitsolution.com | [sheba-it-solution.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/sheba-it-solution.apk) |
 | Maitpanel Travels | https://travel.maitpanel.com | [maitpanel-travel.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/maitpanel-travel.apk) |
 | Maitpanel | https://maitpanel.com | [maitpanel-site.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/maitpanel-site.apk) |
@@ -26,7 +29,7 @@ open it. You never have to download it again, and the links below never change.
    · ডাউনলোড হওয়া ফাইলটা খুলুন। Android "Install unknown apps" অনুমতি চাইলে Chrome (বা Files)-কে একবার অনুমতি দিন।
 3. Tap **Install**. If Play Protect says "unknown developer", tap **More details → Install anyway**.
    · **Install** চাপুন। Play Protect "unknown developer" বললে **More details → Install anyway**।
-4. Keep Chrome installed and up to date (the app uses it to show the site). · Chrome ইনস্টল ও আপডেট রাখুন।
+4. Android 7 or newer is needed. · Android 7 বা তার পরের সংস্করণ লাগবে।
 
 Every app is signed with the same Maitpanel key, so a newer APK installs over the old one without losing anything.
 · সব অ্যাপ একই মেইটপ্যানেল কী দিয়ে সাইন করা, তাই নতুন APK পুরোনোটার ওপর বসে যায়, কিছু হারায় না।
@@ -47,6 +50,7 @@ iPhone-এ ওয়েবসাইটটাই অ্যাপ হিসেব�
 
 ## About · তথ্য
 
-- The apps hold no data and no code of their own: they open the website, and the website does the work.
-- A new APK is published here only if the app shell itself changes (icon, name); the download links stay the same.
+- The apps open the Maitpanel websites and add what a phone can do: barcode scan, fingerprint lock, sharing a photo, and
+  a clear screen when there is no internet.
+- A new APK is published here only when the app itself changes; the download links stay the same.
 - Questions: https://maitpanel.com
