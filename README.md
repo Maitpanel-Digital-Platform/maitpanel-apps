@@ -15,6 +15,7 @@ open it. When the app itself gets a new version, it tells you and asks before it
 | Maitpanel ERP | https://erp.maitpanel.com | [maitpanel-erp.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/maitpanel-erp.apk) |
 | Maitpanel One | https://one.maitpanel.com | [maitpanel-one.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/maitpanel-one.apk) |
 | Maitpanel POS | https://pos.maitpanel.com | [maitpanel-pos.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/maitpanel-pos.apk) |
+| Maitpanel Track | https://track.maitpanel.com | [maitpanel-track.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/maitpanel-track.apk) |
 | My Outlay | https://app.maitpanel.com | [maitpanel-outlay.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/maitpanel-outlay.apk) |
 | Maitpanel Shop | https://shop.maitpanel.com | [maitpanel-shop.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/maitpanel-shop.apk) |
 | Maitpanel Clips | https://clips.maitpanel.com | [maitpanel-clips.apk](https://github.com/Maitpanel-Digital-Platform/maitpanel-apps/releases/latest/download/maitpanel-clips.apk) |
